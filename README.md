@@ -1,4 +1,4 @@
-# hospital-healthcare-analytics
+# Hospital-Healthcare-Analytics
 End-to-end Hospital &amp; Healthcare Analytics project using Excel, Python, PostgreSQL and Power BI.
 
 # 🏥 Hospital & Healthcare Analytics
