@@ -87,14 +87,6 @@ The Power BI dashboard contains:
 - Blood types
 - Medications
 - Test results
-
-### Hospital & Financial Analysis
-- Hospital patient volume
-- Hospital billing
-- Average length of stay
-- Insurance provider analysis
-- Admission-type financial analysis
-
 ---
 
 ## 📈 Key Insights
